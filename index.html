@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Dragon Farm English</title>
+  <meta name="description" content="Game nông trại trồng cây, nuôi rồng và học từ vựng tiếng Anh mỗi ngày.">
+  <meta name="theme-color" content="#cdeccf">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='88'>🐉</text></svg>">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <span class="brand-logo">🐉</span>
+      <div class="brand-text">
+        <div class="brand-name">Dragon Farm English</div>
+        <div class="brand-sub">Trồng cây · Nuôi rồng · Học từ vựng</div>
+      </div>
+    </div>
+    <div class="stats" id="stats"></div>
+  </header>
+
+  <nav class="tabs" id="tabs" aria-label="Menu chính">
+    <button data-action="tab" data-tab="garden" class="active"><span class="tab-icon">🌱</span><span class="tab-label">Vườn</span></button>
+    <button data-action="tab" data-tab="dragons"><span class="tab-icon">🐲</span><span class="tab-label">Rồng</span></button>
+    <button data-action="tab" data-tab="notebook"><span class="tab-icon">📖</span><span class="tab-label">Sổ từ</span><b class="tab-badge" hidden></b></button>
+    <button data-action="tab" data-tab="quests"><span class="tab-icon">🎯</span><span class="tab-label">Nhiệm vụ</span><b class="tab-badge" hidden></b></button>
+    <button data-action="tab" data-tab="settings"><span class="tab-icon">⚙️</span><span class="tab-label">Cài đặt</span></button>
+  </nav>
+
+  <main id="view"></main>
+
+  <div id="modal-root"></div>
+  <div id="toasts" aria-live="polite"></div>
+
+  <!-- Thứ tự tải: dữ liệu → từ vựng → các hệ thống → logic → giao diện → khởi động -->
+  <script src="js/data.js"></script>
+  <script src="js/vocab.js"></script>
+  <script src="js/audio.js"></script>
+  <script src="js/srs.js"></script>
+  <script src="js/storage.js"></script>
+  <script src="js/art.js"></script>
+  <script src="js/game.js"></script>
+  <script src="js/ui.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
